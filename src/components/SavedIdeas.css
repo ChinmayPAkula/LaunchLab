@@ -1,0 +1,61 @@
+.saved-section {
+  margin-top: 2.5rem;
+}
+
+.saved-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.saved-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.clear-btn {
+  font-size: 12px;
+  font-family: 'DM Mono', 'Courier New', monospace;
+  color: #e24b4a;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.clear-btn:hover { text-decoration: underline; }
+
+.saved-item {
+  background: #f9fafb;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  color: #374151;
+}
+
+.saved-item-text { flex: 1; }
+
+.saved-del {
+  font-size: 18px;
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.saved-del:hover { color: #e24b4a; }

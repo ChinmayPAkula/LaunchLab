@@ -1,0 +1,53 @@
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.15;
+  margin-bottom: 0.6rem;
+  color: #111;
+}
+
+.hero p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0;
+}
+
+.generate-btn {
+  margin-top: 1.25rem;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-family: 'Syne', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.12s;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.generate-btn:hover { opacity: 0.82; }
+.generate-btn:active { transform: scale(0.97); }
+
+.btn-icon {
+  display: inline-block;
+  font-style: normal;
+}
+
+.generate-btn.spinning .btn-icon {
+  animation: spin 0.5s linear;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
